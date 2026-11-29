@@ -143,7 +143,7 @@ These limitations highlight the importance of controlled experimental conditions
 
 ## Academic Context
 
-This project was completed as part of the MSc Biomedical Engineering with Digital Healthcare programme at Queen Mary University of London.
+This project was completed as part of the EMS726P Module at Queen Mary University of London.
 
 It demonstrates the application of engineering design principles, computational optimisation, applied mathematics and experimental validation to a practical engineering problem.
 
