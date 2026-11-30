@@ -13,6 +13,8 @@ The work combines applied mathematics, computational engineering, multi-objectiv
 **Module:** EMS726U/P – Engineering Design Optimisation and Decision Making  
 **Project:** CW1 – Paper Helicopter: Multi-objective Experiment Optimum Engineering Design
 
+**Repository:** [jamiemoorearthur/CW1-Group-Project-Helicopter-Multivariable-Optimisation](https://github.com/jamiemoorearthur/CW1-Group-Project-Helicopter-Multivariable-Optimisation)
+
 ## Technology Stack
 
 | Technology / Method | Application |
@@ -35,7 +37,7 @@ The optimisation process evaluates candidate designs to identify configurations 
 
 ### Pareto Front
 
-![Pareto front showing cost versus falling velocity](pareto_front.png)
+![KKT Pareto front showing paper area against descent velocity](./pareto_KKT.png)
 
 *Figure 1. Pareto front illustrating the relationship between assembly cost and falling velocity across candidate paper helicopter designs.*
 
@@ -43,8 +45,8 @@ The optimisation process evaluates candidate designs to identify configurations 
 
 The Pareto front represents the set of non-dominated solutions across the two objectives.
 
-- **Assembly cost (x-axis):** Lower values are preferable when minimising material usage.
-- **Falling velocity (y-axis):** Lower values are preferable for achieving a slower descent.
+- **Descent velocity (x-axis):** Lower values are preferable for achieving a slower descent.
+- **Paper area (y-axis):** Lower values are preferable when minimising material usage. The right-hand axis shows the corresponding cost in pence.
 - **Trade-off:** Reducing falling velocity can require additional material and therefore increased assembly cost.
 - **Design selection:** The preferred configuration depends on the acceptable material cost and required aerodynamic performance.
 
@@ -64,6 +66,10 @@ The KKT framework provides the mathematical foundations for analysing constraine
 These conditions provide a framework for understanding optimality when engineering design variables are subject to practical constraints.
 
 The computational optimisation workflow uses Python, NumPy and pymoo to evaluate candidate solutions and investigate the relationship between competing design objectives.
+
+![Cost constraint shadow price (KKT multiplier) against permitted paper-area budget](./KKT_multipliers.png)
+
+*Figure 2. KKT multiplier λ for the paper-area constraint across permitted budgets (approximately 154–188 cm²). The multiplier decreases as the budget loosens and reaches zero at around 188 cm², where the cost constraint no longer binds. This is consistent with complementary slackness, and the point lines up with the minimum-velocity end of the Pareto front.*
 
 ## Analytical and Experimental Testing
 
