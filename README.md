@@ -13,7 +13,7 @@ The work combines applied mathematics, computational engineering, multi-objectiv
 **Module:** EMS726U/P – Engineering Design Optimisation and Decision Making  
 **Project:** CW1 – Paper Helicopter: Multi-objective Experiment Optimum Engineering Design
 
-**Repository:** [jamiemoorearthur/CW1-Group-Project-Helicopter-Multivariable-Optimisation](https://github.com/jamiemoorearthur/CW1-Group-Project-Helicopter-Multivariable-Optimisation)
+**Repository:** [jamiemoorearthur/CW1-Group-Project-Helicopter-Multivariable-Optimisation](KKT_multipliers.png)
 
 ## Technology Stack
 
@@ -37,7 +37,7 @@ The optimisation process evaluates candidate designs to identify configurations 
 
 ### Pareto Front
 
-![KKT Pareto front showing paper area against descent velocity](./pareto_KKT.png)
+![KKT Pareto front showing paper area against descent velocity](pareto_KKT.png)
 
 *Figure 1. Pareto front illustrating the relationship between assembly cost and falling velocity across candidate paper helicopter designs.*
 
